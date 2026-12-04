@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "n91UBUHk63I",
-      "title": "The dark truth about comfort zones.",
-      "topic": "the art of walking away",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "walking",
-        "masculinity",
-        "success",
-        "stoicism"
-      ],
-      "uploaded_at": "2026-10-08T10:11:00.605022+00:00",
-      "stats": {
-        "views": 36,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-15T03:39:06.403891+00:00"
-      }
-    },
-    {
       "video_id": "bdOEf9753c8",
       "title": "If you feel lost in your 20s, watch this now.",
       "topic": "investing for beginners",
@@ -4184,7 +4163,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4207,7 +4186,7 @@
         "views": 12,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4229,7 +4208,7 @@
         "views": 54,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4252,7 +4231,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4274,7 +4253,7 @@
         "views": 7,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4297,7 +4276,7 @@
         "views": 142,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4320,7 +4299,7 @@
         "views": 5,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4345,7 +4324,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4367,7 +4346,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4385,10 +4364,10 @@
       ],
       "uploaded_at": "2026-12-01T14:53:02.343854+00:00",
       "stats": {
-        "views": 226,
+        "views": 225,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4410,7 +4389,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4434,7 +4413,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4456,7 +4435,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4475,10 +4454,10 @@
       ],
       "uploaded_at": "2026-12-04T09:33:00.820123+00:00",
       "stats": {
-        "views": 24,
-        "likes": 2,
+        "views": 105,
+        "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-04T14:33:29.823248+00:00"
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
       }
     },
     {
@@ -4498,6 +4477,27 @@
         "success"
       ],
       "uploaded_at": "2026-12-04T14:34:35.749523+00:00",
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-04T20:26:53.851863+00:00"
+      }
+    },
+    {
+      "video_id": "qxRqndx13wM",
+      "title": "A lion does not lose sleep over the opinions of sheep.",
+      "topic": "loneliness in men",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "loneliness",
+        "mentalstrength",
+        "masculinity",
+        "stoicism"
+      ],
+      "uploaded_at": "2026-12-04T20:28:02.502844+00:00",
       "stats": null
     }
   ]
