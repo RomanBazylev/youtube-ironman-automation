@@ -1,30 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "ytcHKsHu0Ec",
-      "title": "Your bank account reflects your discipline.",
-      "topic": "Marcus Aurelius and modern leadership",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "marcus",
-        "aurelius",
-        "modern",
-        "leadership",
-        "stoicism",
-        "mentalstrength",
-        "masculinity"
-      ],
-      "uploaded_at": "2026-10-09T10:12:14.813898+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-16T03:35:21.296717+00:00"
-      }
-    },
-    {
       "video_id": "bJzgsCWP_rU",
       "title": "Why average men stay average forever.",
       "topic": "How Walt Disney was fired for lacking imagination then built an empire",
@@ -4164,7 +4140,7 @@
         "views": 54,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4187,7 +4163,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4209,7 +4185,7 @@
         "views": 7,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4232,7 +4208,7 @@
         "views": 142,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4255,7 +4231,7 @@
         "views": 5,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4280,7 +4256,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4302,7 +4278,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4323,7 +4299,7 @@
         "views": 226,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4345,7 +4321,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4369,7 +4345,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4391,7 +4367,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4410,10 +4386,10 @@
       ],
       "uploaded_at": "2026-12-04T09:33:00.820123+00:00",
       "stats": {
-        "views": 105,
+        "views": 106,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4437,7 +4413,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4455,10 +4431,10 @@
       ],
       "uploaded_at": "2026-12-04T20:28:02.502844+00:00",
       "stats": {
-        "views": 102,
+        "views": 99,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4476,10 +4452,10 @@
       ],
       "uploaded_at": "2026-12-05T02:48:23.085785+00:00",
       "stats": {
-        "views": 469,
-        "likes": 8,
+        "views": 826,
+        "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-05T11:35:44.420018+00:00"
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
       }
     },
     {
@@ -4497,6 +4473,30 @@
         "motivation"
       ],
       "uploaded_at": "2026-12-05T11:37:00.193468+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-05T19:59:45.595839+00:00"
+      }
+    },
+    {
+      "video_id": "kntdTZp_PH0",
+      "title": "This one habit separates leaders from followers.",
+      "topic": "how David Goggins transformed himself",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "david",
+        "goggins",
+        "transformed",
+        "himself",
+        "masculinity",
+        "stoicism",
+        "success"
+      ],
+      "uploaded_at": "2026-12-05T20:01:20.678600+00:00",
       "stats": null
     }
   ]
