@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "Rjf4ghpO9wo",
-      "title": "This is why you are always tired.",
-      "topic": "the power of fasting",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "power",
-        "fasting",
-        "masculinity",
-        "stoicism",
-        "motivation"
-      ],
-      "uploaded_at": "2026-10-09T18:07:06.078220+00:00",
-      "stats": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-16T16:14:57.107198+00:00"
-      }
-    },
-    {
       "video_id": "o32CeJ8TRYk",
       "title": "Loneliness is not the problem. Weakness is.",
       "topic": "the power of solitude",
@@ -4160,7 +4138,7 @@
         "views": 7,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4183,7 +4161,7 @@
         "views": 142,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4206,7 +4184,7 @@
         "views": 5,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4231,7 +4209,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4253,7 +4231,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4274,7 +4252,7 @@
         "views": 226,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4296,7 +4274,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4320,7 +4298,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4342,7 +4320,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4364,7 +4342,7 @@
         "views": 106,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4388,7 +4366,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4406,10 +4384,10 @@
       ],
       "uploaded_at": "2026-12-04T20:28:02.502844+00:00",
       "stats": {
-        "views": 99,
+        "views": 100,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4430,7 +4408,7 @@
         "views": 855,
         "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4452,7 +4430,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4476,7 +4454,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-06T02:07:44.068704+00:00"
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
       }
     },
     {
@@ -4494,6 +4472,28 @@
         "success"
       ],
       "uploaded_at": "2026-12-06T02:09:00.160706+00:00",
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-06T11:30:13.070304+00:00"
+      }
+    },
+    {
+      "video_id": "k-12HHjC_3U",
+      "title": "One cold shower taught me more than 4 years of college.",
+      "topic": "what high-quality women look for",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "high-quality",
+        "women",
+        "masculinity",
+        "success",
+        "mentalstrength"
+      ],
+      "uploaded_at": "2026-12-06T11:31:55.346165+00:00",
       "stats": null
     }
   ]
