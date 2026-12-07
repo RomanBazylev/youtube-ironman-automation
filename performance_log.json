@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "29UWNxi1zpU",
-      "title": "The dark truth about comfort zones.",
-      "topic": "accountability",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "accountability",
-        "success",
-        "stoicism",
-        "mentalstrength"
-      ],
-      "uploaded_at": "2026-10-10T21:18:42.610386+00:00",
-      "stats": {
-        "views": 11,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-17T20:16:04.586405+00:00"
-      }
-    },
-    {
       "video_id": "MtYJJPSkHL8",
       "title": "The truth about discipline nobody wants to hear.",
       "topic": "samurai principles for modern men",
@@ -4165,7 +4144,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4186,7 +4165,7 @@
         "views": 226,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4208,7 +4187,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4232,7 +4211,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4254,7 +4233,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4276,7 +4255,7 @@
         "views": 106,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4300,7 +4279,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4321,7 +4300,7 @@
         "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4342,7 +4321,7 @@
         "views": 903,
         "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4364,7 +4343,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4388,7 +4367,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4410,7 +4389,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4429,10 +4408,10 @@
       ],
       "uploaded_at": "2026-12-06T11:31:55.346165+00:00",
       "stats": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4450,10 +4429,10 @@
       ],
       "uploaded_at": "2026-12-06T20:00:28.854941+00:00",
       "stats": {
-        "views": 135,
+        "views": 158,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4474,7 +4453,7 @@
         "views": 48,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-07T12:49:34.167830+00:00"
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
       }
     },
     {
@@ -4491,6 +4470,31 @@
         "success"
       ],
       "uploaded_at": "2026-12-07T12:51:02.597109+00:00",
+      "stats": {
+        "views": 213,
+        "likes": 8,
+        "comments": 0,
+        "fetched_at": "2026-12-07T18:54:39.060468+00:00"
+      }
+    },
+    {
+      "video_id": "TdRntSqFAII",
+      "title": "The silent habit that builds empires.",
+      "topic": "How Andrew Carnegie went from factory boy to richest man alive",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "andrew",
+        "carnegie",
+        "factory",
+        "richest",
+        "alive",
+        "masculinity",
+        "success",
+        "mentalstrength"
+      ],
+      "uploaded_at": "2026-12-07T18:55:58.192684+00:00",
       "stats": null
     }
   ]
