@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "VoH8U1pXf7o",
-      "title": "A lion does not lose sleep over the opinions of sheep.",
-      "topic": "delayed gratification and success",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "delayed",
-        "gratification",
-        "success",
-        "motivation",
-        "stoicism"
-      ],
-      "uploaded_at": "2026-10-12T00:18:09.783016+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-18T22:50:22.374265+00:00"
-      }
-    },
-    {
       "video_id": "ZgKk83mNi1k",
       "title": "The strongest men in history all did this.",
       "topic": "training like a warrior",
@@ -4144,7 +4122,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4166,7 +4144,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4188,7 +4166,7 @@
         "views": 106,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4212,7 +4190,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4233,7 +4211,7 @@
         "views": 102,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4254,7 +4232,7 @@
         "views": 903,
         "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4276,7 +4254,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4300,7 +4278,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4322,7 +4300,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4344,7 +4322,7 @@
         "views": 18,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4365,7 +4343,7 @@
         "views": 226,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4386,7 +4364,7 @@
         "views": 51,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4407,7 +4385,7 @@
         "views": 1003,
         "likes": 16,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4432,7 +4410,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4456,7 +4434,7 @@
         "views": 73,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4474,10 +4452,10 @@
       ],
       "uploaded_at": "2026-12-09T03:24:02.723381+00:00",
       "stats": {
-        "views": 429,
+        "views": 436,
         "likes": 5,
         "comments": 0,
-        "fetched_at": "2026-12-09T20:08:31.207662+00:00"
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
       }
     },
     {
@@ -4495,6 +4473,31 @@
         "masculinity"
       ],
       "uploaded_at": "2026-12-09T20:09:21.590169+00:00",
+      "stats": {
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-09T20:20:17.917712+00:00"
+      }
+    },
+    {
+      "video_id": "Ga8Ejh0TBOU",
+      "title": "Your bank account reflects your discipline.",
+      "topic": "How Walt Disney was fired for lacking imagination then built an empire",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "disney",
+        "fired",
+        "lacking",
+        "imagination",
+        "built",
+        "stoicism",
+        "success",
+        "motivation"
+      ],
+      "uploaded_at": "2026-12-09T20:21:18.743481+00:00",
       "stats": null
     }
   ]
