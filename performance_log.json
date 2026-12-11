@@ -1,31 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "LxxFbjhBbS4",
-      "title": "Your morning routine is either building you or breaking you.",
-      "topic": "The untold story of Dwayne Johnson's depression and comeback",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "untold",
-        "story",
-        "dwayne",
-        "johnson's",
-        "depression",
-        "stoicism",
-        "masculinity",
-        "success"
-      ],
-      "uploaded_at": "2026-10-14T11:32:32.977028+00:00",
-      "stats": {
-        "views": 3,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-21T11:29:09.018000+00:00"
-      }
-    },
-    {
       "video_id": "CxntPai-m5c",
       "title": "Strong men do this when no one is watching.",
       "topic": "how strong men handle conflict",
@@ -4167,7 +4142,7 @@
         "views": 903,
         "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4189,7 +4164,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4213,7 +4188,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4235,7 +4210,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4257,7 +4232,7 @@
         "views": 18,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4278,7 +4253,7 @@
         "views": 225,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4299,7 +4274,7 @@
         "views": 51,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4320,7 +4295,7 @@
         "views": 1006,
         "likes": 16,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4345,7 +4320,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4369,7 +4344,7 @@
         "views": 74,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4390,7 +4365,7 @@
         "views": 911,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4412,7 +4387,7 @@
         "views": 43,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4437,7 +4412,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4459,7 +4434,7 @@
         "views": 185,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4481,7 +4456,7 @@
         "views": 127,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-11T22:58:53.288965+00:00"
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
       }
     },
     {
@@ -4499,6 +4474,31 @@
         "masculinity"
       ],
       "uploaded_at": "2026-12-11T22:59:53.055053+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-11T23:06:07.991499+00:00"
+      }
+    },
+    {
+      "video_id": "N6RzpW7moes",
+      "title": "Loneliness is not the problem. Weakness is.",
+      "topic": "Theodore Roosevelt — the sickly boy who became the toughest president",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "theodore",
+        "roosevelt",
+        "sickly",
+        "became",
+        "toughest",
+        "mentalstrength",
+        "success",
+        "stoicism"
+      ],
+      "uploaded_at": "2026-12-11T23:07:14.421690+00:00",
       "stats": null
     }
   ]
