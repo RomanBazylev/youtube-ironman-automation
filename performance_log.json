@@ -1,29 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "Bwgex8FgXzU",
-      "title": "The truth about discipline nobody wants to hear.",
-      "topic": "samurai principles for modern men",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "samurai",
-        "principles",
-        "modern",
-        "mentalstrength",
-        "motivation",
-        "stoicism"
-      ],
-      "uploaded_at": "2026-10-14T23:46:32.799066+00:00",
-      "stats": {
-        "views": 527,
-        "likes": 16,
-        "comments": 0,
-        "fetched_at": "2026-10-21T21:22:07.250375+00:00"
-      }
-    },
-    {
       "video_id": "rDxc7XVQb3c",
       "title": "One cold shower taught me more than 4 years of college.",
       "topic": "quitting a dead-end job",
@@ -4228,7 +4205,7 @@
         "views": 51,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4249,7 +4226,7 @@
         "views": 1006,
         "likes": 16,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4274,7 +4251,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4298,7 +4275,7 @@
         "views": 74,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4316,10 +4293,10 @@
       ],
       "uploaded_at": "2026-12-09T03:24:02.723381+00:00",
       "stats": {
-        "views": 912,
+        "views": 914,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4341,7 +4318,7 @@
         "views": 44,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4366,7 +4343,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4388,7 +4365,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4407,10 +4384,10 @@
       ],
       "uploaded_at": "2026-12-11T05:28:57.927461+00:00",
       "stats": {
-        "views": 365,
+        "views": 369,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4429,10 +4406,10 @@
       ],
       "uploaded_at": "2026-12-11T22:59:53.055053+00:00",
       "stats": {
-        "views": 115,
+        "views": 133,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4454,10 +4431,10 @@
       ],
       "uploaded_at": "2026-12-11T23:07:14.421690+00:00",
       "stats": {
-        "views": 35,
+        "views": 40,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4482,7 +4459,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-13T05:50:59.089232+00:00"
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
       }
     },
     {
@@ -4499,6 +4476,30 @@
         "motivation"
       ],
       "uploaded_at": "2026-12-13T05:52:11.727706+00:00",
+      "stats": {
+        "views": 831,
+        "likes": 17,
+        "comments": 1,
+        "fetched_at": "2026-12-13T21:00:30.452378+00:00"
+      }
+    },
+    {
+      "video_id": "nH_lVETpTfs",
+      "title": "If you feel lost in your 20s, watch this now.",
+      "topic": "Marcus Aurelius and modern leadership",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "marcus",
+        "aurelius",
+        "modern",
+        "leadership",
+        "masculinity",
+        "success",
+        "mentalstrength"
+      ],
+      "uploaded_at": "2026-12-13T21:01:38.919938+00:00",
       "stats": null
     }
   ]
