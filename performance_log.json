@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "_E18dHMv1dA",
-      "title": "The truth about discipline nobody wants to hear.",
-      "topic": "success mindset",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "success",
-        "mentalstrength",
-        "stoicism",
-        "motivation"
-      ],
-      "uploaded_at": "2026-10-15T11:01:33.429092+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-22T03:43:23.851125+00:00"
-      }
-    },
-    {
       "video_id": "TqXgTIuwXbs",
       "title": "Weak men ignore this until it destroys them.",
       "topic": "being a better father",
@@ -4253,7 +4232,7 @@
         "views": 74,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4274,7 +4253,7 @@
         "views": 914,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4296,7 +4275,7 @@
         "views": 44,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4321,7 +4300,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4343,7 +4322,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4362,10 +4341,10 @@
       ],
       "uploaded_at": "2026-12-11T05:28:57.927461+00:00",
       "stats": {
-        "views": 369,
+        "views": 370,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4384,10 +4363,10 @@
       ],
       "uploaded_at": "2026-12-11T22:59:53.055053+00:00",
       "stats": {
-        "views": 137,
+        "views": 136,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4409,10 +4388,10 @@
       ],
       "uploaded_at": "2026-12-11T23:07:14.421690+00:00",
       "stats": {
-        "views": 43,
+        "views": 65,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4437,7 +4416,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4455,10 +4434,10 @@
       ],
       "uploaded_at": "2026-12-13T05:52:11.727706+00:00",
       "stats": {
-        "views": 903,
+        "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4479,10 +4458,10 @@
       ],
       "uploaded_at": "2026-12-13T21:01:38.919938+00:00",
       "stats": {
-        "views": 33,
+        "views": 50,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-14T09:27:51.304228+00:00"
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
       }
     },
     {
@@ -4500,6 +4479,31 @@
         "motivation"
       ],
       "uploaded_at": "2026-12-14T09:29:12.004607+00:00",
+      "stats": {
+        "views": 73,
+        "likes": 2,
+        "comments": 0,
+        "fetched_at": "2026-12-15T01:07:09.614936+00:00"
+      }
+    },
+    {
+      "video_id": "I-OqRA8VQwA",
+      "title": "The dark truth about comfort zones.",
+      "topic": "How Mike Tyson became the youngest heavyweight champion at 20",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "tyson",
+        "became",
+        "youngest",
+        "heavyweight",
+        "champion",
+        "masculinity",
+        "stoicism",
+        "success"
+      ],
+      "uploaded_at": "2026-12-15T01:08:16.391034+00:00",
       "stats": null
     }
   ]
