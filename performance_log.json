@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "jwbJHRXr2rA",
-      "title": "If you feel lost in your 20s, watch this now.",
-      "topic": "side hustle mindset",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "hustle",
-        "success",
-        "stoicism",
-        "motivation"
-      ],
-      "uploaded_at": "2026-10-15T21:03:36.650222+00:00",
-      "stats": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-22T16:47:34.384399+00:00"
-      }
-    },
-    {
       "video_id": "lwAlA82_hm0",
       "title": "Your bank account reflects your discipline.",
       "topic": "side hustle mindset",
@@ -4252,7 +4231,7 @@
         "views": 44,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4277,7 +4256,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4299,7 +4278,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4321,7 +4300,7 @@
         "views": 370,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4343,7 +4322,7 @@
         "views": 136,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4368,7 +4347,7 @@
         "views": 67,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4393,7 +4372,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4414,7 +4393,7 @@
         "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4435,10 +4414,10 @@
       ],
       "uploaded_at": "2026-12-13T21:01:38.919938+00:00",
       "stats": {
-        "views": 55,
+        "views": 54,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4457,10 +4436,10 @@
       ],
       "uploaded_at": "2026-12-14T09:29:12.004607+00:00",
       "stats": {
-        "views": 91,
+        "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4482,10 +4461,10 @@
       ],
       "uploaded_at": "2026-12-15T01:08:16.391034+00:00",
       "stats": {
-        "views": 1,
+        "views": 14,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-15T09:39:34.027727+00:00"
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
       }
     },
     {
@@ -4504,6 +4483,28 @@
         "masculinity"
       ],
       "uploaded_at": "2026-12-15T09:41:10.599108+00:00",
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+      }
+    },
+    {
+      "video_id": "XCTzqtVAG-M",
+      "title": "This is why you are always tired.",
+      "topic": "lessons from Navy SEAL training",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "lessons",
+        "training",
+        "motivation",
+        "stoicism",
+        "mentalstrength"
+      ],
+      "uploaded_at": "2026-12-16T05:41:13.236222+00:00",
       "stats": null
     }
   ]
