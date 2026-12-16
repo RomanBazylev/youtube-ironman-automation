@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "qdhxK2d1mb8",
-      "title": "This is why you are always tired.",
-      "topic": "mental toughness",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "mental",
-        "toughness",
-        "mentalstrength",
-        "stoicism",
-        "masculinity"
-      ],
-      "uploaded_at": "2026-10-16T10:56:24.157597+00:00",
-      "stats": {
-        "views": 63,
-        "likes": 1,
-        "comments": 0,
-        "fetched_at": "2026-10-23T04:00:53.687412+00:00"
-      }
-    },
-    {
       "video_id": "3hznqv7eKxk",
       "title": "The truth about discipline nobody wants to hear.",
       "topic": "The complete story of Navy SEAL Hell Week — who survives and why",
@@ -4210,7 +4188,7 @@
         "views": 44,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4235,7 +4213,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4257,7 +4235,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4279,7 +4257,7 @@
         "views": 370,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4301,7 +4279,7 @@
         "views": 136,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4326,7 +4304,7 @@
         "views": 67,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4351,7 +4329,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4372,7 +4350,7 @@
         "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4396,7 +4374,7 @@
         "views": 54,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4418,7 +4396,7 @@
         "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4443,7 +4421,7 @@
         "views": 18,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4466,7 +4444,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4488,7 +4466,7 @@
         "views": 4,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
       }
     },
     {
@@ -4506,6 +4484,29 @@
         "stoicism"
       ],
       "uploaded_at": "2026-12-16T16:50:08.798001+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-16T16:55:36.955370+00:00"
+      }
+    },
+    {
+      "video_id": "AuarQvcYNvA",
+      "title": "One cold shower taught me more than 4 years of college.",
+      "topic": "How David Goggins went from 300 lbs exterminator to Navy SEAL",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "david",
+        "goggins",
+        "exterminator",
+        "motivation",
+        "success",
+        "stoicism"
+      ],
+      "uploaded_at": "2026-12-16T16:56:55.548227+00:00",
       "stats": null
     }
   ]
