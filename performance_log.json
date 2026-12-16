@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "lwAlA82_hm0",
-      "title": "Your bank account reflects your discipline.",
-      "topic": "side hustle mindset",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "hustle",
-        "motivation",
-        "masculinity",
-        "mentalstrength"
-      ],
-      "uploaded_at": "2026-10-16T03:36:26.518481+00:00",
-      "stats": {
-        "views": 48,
-        "likes": 1,
-        "comments": 0,
-        "fetched_at": "2026-10-22T21:17:29.948861+00:00"
-      }
-    },
-    {
       "video_id": "qdhxK2d1mb8",
       "title": "This is why you are always tired.",
       "topic": "mental toughness",
@@ -4231,7 +4210,7 @@
         "views": 44,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4256,7 +4235,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4278,7 +4257,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4300,7 +4279,7 @@
         "views": 370,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4322,7 +4301,7 @@
         "views": 136,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4347,7 +4326,7 @@
         "views": 67,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4372,7 +4351,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4393,7 +4372,7 @@
         "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4417,7 +4396,7 @@
         "views": 54,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4439,7 +4418,7 @@
         "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4461,10 +4440,10 @@
       ],
       "uploaded_at": "2026-12-15T01:08:16.391034+00:00",
       "stats": {
-        "views": 14,
+        "views": 18,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4487,7 +4466,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T05:39:52.188279+00:00"
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
       }
     },
     {
@@ -4505,6 +4484,28 @@
         "mentalstrength"
       ],
       "uploaded_at": "2026-12-16T05:41:13.236222+00:00",
+      "stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-16T16:48:39.819951+00:00"
+      }
+    },
+    {
+      "video_id": "WaBJ6Z6jUqA",
+      "title": "This one habit separates leaders from followers.",
+      "topic": "habits of winners",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "habits",
+        "winners",
+        "mentalstrength",
+        "masculinity",
+        "stoicism"
+      ],
+      "uploaded_at": "2026-12-16T16:50:08.798001+00:00",
       "stats": null
     }
   ]
