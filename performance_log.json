@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "z05hUViHb4M",
-      "title": "Loneliness is not the problem. Weakness is.",
-      "topic": "the danger of comparison",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "danger",
-        "comparison",
-        "success",
-        "stoicism",
-        "masculinity"
-      ],
-      "uploaded_at": "2026-10-16T16:16:01.944285+00:00",
-      "stats": {
-        "views": 135,
-        "likes": 4,
-        "comments": 0,
-        "fetched_at": "2026-10-23T11:18:50.857473+00:00"
-      }
-    },
-    {
       "video_id": "SI62P1EJMbg",
       "title": "Most men will never recover from this mistake.",
       "topic": "building wealth from zero",
@@ -4212,7 +4190,7 @@
         "views": 188,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4234,7 +4212,7 @@
         "views": 370,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4256,7 +4234,7 @@
         "views": 136,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4281,7 +4259,7 @@
         "views": 67,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4306,7 +4284,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4327,7 +4305,7 @@
         "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4351,7 +4329,7 @@
         "views": 52,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4373,7 +4351,7 @@
         "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4395,10 +4373,10 @@
       ],
       "uploaded_at": "2026-12-15T01:08:16.391034+00:00",
       "stats": {
-        "views": 21,
+        "views": 22,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4421,7 +4399,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4443,7 +4421,7 @@
         "views": 6,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4462,10 +4440,10 @@
       ],
       "uploaded_at": "2026-12-16T16:50:08.798001+00:00",
       "stats": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4488,7 +4466,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-16T23:49:49.312343+00:00"
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
       }
     },
     {
@@ -4505,6 +4483,27 @@
         "mentalstrength"
       ],
       "uploaded_at": "2026-12-16T23:50:49.043700+00:00",
+      "stats": {
+        "views": 5,
+        "likes": 1,
+        "comments": 0,
+        "fetched_at": "2026-12-17T04:58:35.998381+00:00"
+      }
+    },
+    {
+      "video_id": "El9qba5DvDY",
+      "title": "Most men will never recover from this mistake.",
+      "topic": "accountability",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "accountability",
+        "stoicism",
+        "mentalstrength",
+        "success"
+      ],
+      "uploaded_at": "2026-12-17T05:00:04.768067+00:00",
       "stats": null
     }
   ]
