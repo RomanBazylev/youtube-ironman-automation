@@ -1,29 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "C55uONFO_Uw",
-      "title": "A lion does not lose sleep over the opinions of sheep.",
-      "topic": "Arnold Schwarzenegger's 6 rules of success",
-      "tags": [
-        "discipline",
-        "mindset",
-        "selfimprovement",
-        "arnold",
-        "schwarzenegger's",
-        "rules",
-        "success",
-        "masculinity",
-        "motivation"
-      ],
-      "uploaded_at": "2026-10-18T03:32:59.867122+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-24T22:57:35.550368+00:00"
-      }
-    },
-    {
       "video_id": "oXmv8yN0gh0",
       "title": "The silent habit that builds empires.",
       "topic": "ancient Greek ideas about manhood",
@@ -4129,7 +4106,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4150,7 +4127,7 @@
         "views": 900,
         "likes": 17,
         "comments": 1,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4174,7 +4151,7 @@
         "views": 52,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4196,7 +4173,7 @@
         "views": 101,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4221,7 +4198,7 @@
         "views": 22,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4244,7 +4221,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4266,7 +4243,7 @@
         "views": 6,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4288,7 +4265,7 @@
         "views": 10,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4311,7 +4288,7 @@
         "views": 7,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4329,10 +4306,10 @@
       ],
       "uploaded_at": "2026-12-16T23:50:49.043700+00:00",
       "stats": {
-        "views": 23,
+        "views": 29,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4353,7 +4330,7 @@
         "views": 12,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4376,7 +4353,7 @@
         "views": 8,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4395,10 +4372,10 @@
       ],
       "uploaded_at": "2026-12-17T19:34:20.368305+00:00",
       "stats": {
-        "views": 36,
+        "views": 37,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4416,10 +4393,10 @@
       ],
       "uploaded_at": "2026-12-18T00:16:57.779317+00:00",
       "stats": {
-        "views": 515,
+        "views": 521,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4438,10 +4415,10 @@
       ],
       "uploaded_at": "2026-12-18T09:15:41.566429+00:00",
       "stats": {
-        "views": 69,
+        "views": 73,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4466,7 +4443,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4487,10 +4464,10 @@
       ],
       "uploaded_at": "2026-12-18T17:30:43.045321+00:00",
       "stats": {
-        "views": 969,
+        "views": 990,
         "likes": 13,
         "comments": 0,
-        "fetched_at": "2026-12-18T21:40:44.300772+00:00"
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
       }
     },
     {
@@ -4506,6 +4483,28 @@
         "motivation"
       ],
       "uploaded_at": "2026-12-18T21:42:16.207037+00:00",
+      "stats": {
+        "views": 90,
+        "likes": 6,
+        "comments": 0,
+        "fetched_at": "2026-12-19T04:17:21.525675+00:00"
+      }
+    },
+    {
+      "video_id": "WgJASc3tNn0",
+      "title": "The truth about discipline nobody wants to hear.",
+      "topic": "reprogramming your subconscious mind",
+      "tags": [
+        "discipline",
+        "mindset",
+        "selfimprovement",
+        "reprogramming",
+        "subconscious",
+        "success",
+        "mentalstrength",
+        "masculinity"
+      ],
+      "uploaded_at": "2026-12-19T04:18:47.755774+00:00",
       "stats": null
     }
   ]
